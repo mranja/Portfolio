@@ -1,0 +1,11 @@
+.app-container {
+  min-height: 100vh;
+  position: relative;
+  background-color: var(--bg-primary);
+  overflow: hidden;
+}
+
+main {
+  position: relative;
+  z-index: 10;
+}
